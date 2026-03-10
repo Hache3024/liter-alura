@@ -1,0 +1,12 @@
+com/hache/client/ApiClient.class
+com/hache/models/Autor.class
+com/hache/models/Libro.class
+com/hache/service/ResultadoBusquedaLibro.class
+com/hache/repository/LibroRepository.class
+com/hache/principal/Main.class
+com/hache/repository/AutorRepository.class
+com/hache/service/CatalogoService.class
+com/hache/models/Author.class
+com/hache/service/GutendexService.class
+com/hache/models/GutendexResponse.class
+com/hache/models/Book.class

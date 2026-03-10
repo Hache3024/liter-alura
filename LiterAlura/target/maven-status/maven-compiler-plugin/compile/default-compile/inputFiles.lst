@@ -1,0 +1,12 @@
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/client/ApiClient.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/models/Author.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/models/Autor.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/models/Book.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/models/GutendexResponse.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/models/Libro.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/principal/Main.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/repository/AutorRepository.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/repository/LibroRepository.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/service/CatalogoService.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/service/GutendexService.java
+/home/hache/IdeaProjects/AluraChallenges/liter-alura/LiterAlura/src/main/java/com/hache/service/ResultadoBusquedaLibro.java
